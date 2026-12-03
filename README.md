@@ -1,6 +1,14 @@
 # DaME-Data-aware-Metadata-Enrichment-for-semantic-discovery-of-modelling-inputs
 Reproduction files for the environmental modelling study. The corpus contains 141 matched metadata pairs, 23 dataset families and four environmental information domains.
 
+## Metadata
+
+The original and enriched metadata archives contain the 141 matched records used in this study.
+
+Both archives are available under the Releases section of this repository.
+
+Download Pre.zip and Post.zip and place them in the data directory before running the analyses from the original metadata. The archives do not need to be extracted.
+
 ## Reproduce the reported statistics
 
 Python 3.11 is recommended. From the repository directory:
