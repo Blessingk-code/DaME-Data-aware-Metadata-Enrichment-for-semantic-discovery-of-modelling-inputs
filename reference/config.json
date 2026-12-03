@@ -1,0 +1,11 @@
+{
+  "checkpoint": "intfloat/multilingual-e5-base",
+  "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "torch": "2.15.0+cpu",
+  "transformers": "4.57.6",
+  "chunk": 448,
+  "overlap": 64,
+  "context_cap": 48,
+  "value_cap": 50,
+  "device": "cpu"
+}
